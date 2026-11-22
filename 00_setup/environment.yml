@@ -1,0 +1,19 @@
+name: darkhiggs
+channels: [conda-forge, nodefaults]
+dependencies:
+  - python=3.11
+  - uproot
+  - awkward
+  - coffea
+  - correctionlib
+  - hist
+  - vector
+  - fsspec-xrootd
+  - xrootd
+  - pyyaml
+  - pandas
+  - pyarrow
+  - matplotlib
+  - mplhep
+  - xgboost
+  - pytorch-cpu

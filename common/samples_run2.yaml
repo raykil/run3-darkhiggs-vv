@@ -1,0 +1,1492 @@
+background:
+  DYJetsToLL:
+    ? /DYJetsToLL_LHEFilterPtZ-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 40115413
+      nfiles: 46
+      size_gb: 106.1
+    ? /DYJetsToLL_LHEFilterPtZ-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 38787711
+      nfiles: 44
+      size_gb: 102.8
+    ? /DYJetsToLL_LHEFilterPtZ-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 80740184
+      nfiles: 85
+      size_gb: 219.4
+    ? /DYJetsToLL_LHEFilterPtZ-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 79621344
+      nfiles: 81
+      size_gb: 213.1
+    ? /DYJetsToLL_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 12085183
+      nfiles: 21
+      size_gb: 43.3
+    ? /DYJetsToLL_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 12318492
+      nfiles: 19
+      size_gb: 44.3
+    ? /DYJetsToLL_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 24283448
+      nfiles: 34
+      size_gb: 88.7
+    ? /DYJetsToLL_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 24195330
+      nfiles: 35
+      size_gb: 87.7
+    ? /DYJetsToLL_LHEFilterPtZ-400To650_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 1993002
+      nfiles: 5
+      size_gb: 7.8
+    ? /DYJetsToLL_LHEFilterPtZ-400To650_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 1980401
+      nfiles: 4
+      size_gb: 7.7
+    ? /DYJetsToLL_LHEFilterPtZ-400To650_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 4042549
+      nfiles: 10
+      size_gb: 16.0
+    ? /DYJetsToLL_LHEFilterPtZ-400To650_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 3954087
+      nfiles: 11
+      size_gb: 15.5
+    ? /DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 1999583
+      nfiles: 5
+      size_gb: 8.2
+    ? /DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2018613
+      nfiles: 5
+      size_gb: 8.3
+    ? /DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 4034670
+      nfiles: 8
+      size_gb: 16.6
+    ? /DYJetsToLL_LHEFilterPtZ-650ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 3994997
+      nfiles: 10
+      size_gb: 16.4
+  GJets:
+    ? /GJets_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODAPVv15-4cores5k_150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 8461618
+      nfiles: 9
+      size_gb: 15.1
+    ? /GJets_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODv15-4cores5k_150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 9624073
+      nfiles: 12
+      size_gb: 17.2
+    ? /GJets_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL17NanoAODv15-4cores5k_150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 23353502
+      nfiles: 22
+      size_gb: 42.9
+    ? /GJets_HT-100To200_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL18NanoAODv15-4cores5k_150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 31722998
+      nfiles: 39
+      size_gb: 57.5
+    ? /GJets_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 19037560
+      nfiles: 27
+      size_gb: 45.3
+    /GJets_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 18315845
+      nfiles: 27
+      size_gb: 43.8
+    /GJets_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v3/NANOAODSIM:
+      nevents: 39619213
+      nfiles: 44
+      size_gb: 96.7
+    /GJets_HT-200To400_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 62557132
+      nfiles: 74
+      size_gb: 149.7
+    ? /GJets_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 4338294
+      nfiles: 9
+      size_gb: 14.0
+    /GJets_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 4475962
+      nfiles: 9
+      size_gb: 14.5
+    /GJets_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 11970409
+      nfiles: 21
+      size_gb: 39.4
+    /GJets_HT-400To600_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 16896943
+      nfiles: 28
+      size_gb: 55.0
+    ? /GJets_HT-600ToInf_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 4624766
+      nfiles: 9
+      size_gb: 17.4
+    /GJets_HT-600ToInf_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 4208919
+      nfiles: 7
+      size_gb: 15.9
+    /GJets_HT-600ToInf_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 11425129
+      nfiles: 22
+      size_gb: 43.7
+    /GJets_HT-600ToInf_TuneCP5_13TeV-madgraphMLM-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 16678401
+      nfiles: 30
+      size_gb: 63.3
+  Higgs:
+    ? /WminusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2576448
+      nfiles: 4
+      size_gb: 5.9
+    ? /WminusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2238522
+      nfiles: 2
+      size_gb: 5.2
+    ? /WminusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 4824508
+      nfiles: 7
+      size_gb: 11.4
+    ? /WminusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 4870968
+      nfiles: 6
+      size_gb: 11.4
+    ? /WplusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2627730
+      nfiles: 4
+      size_gb: 6.1
+    ? /WplusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2237106
+      nfiles: 3
+      size_gb: 5.2
+    /WplusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 4862115
+      nfiles: 8
+      size_gb: 11.6
+    /WplusH_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 4853959
+      nfiles: 7
+      size_gb: 11.5
+    ? /ZH_HToBB_ZToNuNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2543490
+      nfiles: 4
+      size_gb: 4.9
+    /ZH_HToBB_ZToNuNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 2194852
+      nfiles: 3
+      size_gb: 4.2
+    /ZH_HToBB_ZToNuNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 4869506
+      nfiles: 8
+      size_gb: 9.6
+    /ZH_HToBB_ZToNuNu_M-125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 4845125
+      nfiles: 6
+      size_gb: 9.4
+    ? /ttHToNonbb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 1977996
+      nfiles: 4
+      size_gb: 8.4
+    /ttHToNonbb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 2240994
+      nfiles: 6
+      size_gb: 9.6
+    /ttHToNonbb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 5070989
+      nfiles: 12
+      size_gb: 22.1
+    /ttHToNonbb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 7328993
+      nfiles: 17
+      size_gb: 31.6
+    /ttHTobb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM:
+      nevents: 4107000
+      nfiles: 9
+      size_gb: 17.5
+    /ttHTobb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 4937000
+      nfiles: 11
+      size_gb: 21.2
+    /ttHTobb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 7825000
+      nfiles: 17
+      size_gb: 34.1
+    /ttHTobb_M125_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 9599000
+      nfiles: 18
+      size_gb: 41.3
+  QCD:
+    ? /QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 4773503
+      nfiles: 13
+      size_gb: 19.1
+    ? /QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 4365993
+      nfiles: 10
+      size_gb: 17.5
+    ? /QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 10256089
+      nfiles: 22
+      size_gb: 41.4
+    ? /QCD_HT1000to1500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 14527915
+      nfiles: 24
+      size_gb: 58.2
+    ? /QCD_HT1500to2000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 3503675
+      nfiles: 8
+      size_gb: 15.1
+    ? /QCD_HT1500to2000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 3217830
+      nfiles: 8
+      size_gb: 13.9
+    ? /QCD_HT1500to2000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 7701876
+      nfiles: 17
+      size_gb: 33.5
+    ? /QCD_HT1500to2000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 10871473
+      nfiles: 22
+      size_gb: 47.0
+    ? /QCD_HT2000toInf_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 1629000
+      nfiles: 4
+      size_gb: 7.5
+    ? /QCD_HT2000toInf_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 1847781
+      nfiles: 5
+      size_gb: 8.5
+    ? /QCD_HT2000toInf_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 4112573
+      nfiles: 9
+      size_gb: 19.0
+    ? /QCD_HT2000toInf_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 5374711
+      nfiles: 13
+      size_gb: 24.7
+    ? /QCD_HT200to300_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 18273591
+      nfiles: 18
+      size_gb: 32.7
+    ? /QCD_HT200to300_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 17569141
+      nfiles: 17
+      size_gb: 31.5
+    ? /QCD_HT200to300_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 42714435
+      nfiles: 39
+      size_gb: 78.4
+    ? /QCD_HT200to300_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 57336623
+      nfiles: 64
+      size_gb: 103.8
+    ? /QCD_HT300to500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 15341307
+      nfiles: 16
+      size_gb: 36.9
+    ? /QCD_HT300to500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 16747056
+      nfiles: 22
+      size_gb: 40.4
+    ? /QCD_HT300to500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 42560630
+      nfiles: 49
+      size_gb: 104.7
+    ? /QCD_HT300to500_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 61705174
+      nfiles: 65
+      size_gb: 148.8
+    ? /QCD_HT500to700_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 15775001
+      nfiles: 23
+      size_gb: 50.6
+    ? /QCD_HT500to700_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 15222746
+      nfiles: 23
+      size_gb: 49.1
+    ? /QCD_HT500to700_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 36194860
+      nfiles: 51
+      size_gb: 118.5
+    ? /QCD_HT500to700_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 49184771
+      nfiles: 79
+      size_gb: 159.0
+    ? /QCD_HT700to1000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 15808790
+      nfiles: 29
+      size_gb: 57.2
+    ? /QCD_HT700to1000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 13905714
+      nfiles: 22
+      size_gb: 50.6
+    ? /QCD_HT700to1000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 34051754
+      nfiles: 51
+      size_gb: 125.3
+    ? /QCD_HT700to1000_TuneCP5_PSWeights_13TeV-madgraph-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 48506751
+      nfiles: 77
+      size_gb: 177.0
+  SingleTop:
+    ? /ST_s-channel_4f_leptonDecays_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 5518000
+      nfiles: 7
+      size_gb: 12.1
+    ? /ST_s-channel_4f_leptonDecays_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 5471000
+      nfiles: 6
+      size_gb: 12.0
+    ? /ST_s-channel_4f_leptonDecays_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 13882000
+      nfiles: 19
+      size_gb: 31.3
+    ? /ST_s-channel_4f_leptonDecays_TuneCP5_13TeV-amcatnlo-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 19365999
+      nfiles: 21
+      size_gb: 43.1
+    ? /ST_t-channel_antitop_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 31024000
+      nfiles: 32
+      size_gb: 70.5
+    ? /ST_t-channel_antitop_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 30609000
+      nfiles: 35
+      size_gb: 69.7
+    ? /ST_t-channel_antitop_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 69921000
+      nfiles: 74
+      size_gb: 162.7
+    ? /ST_t-channel_antitop_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 95833000
+      nfiles: 101
+      size_gb: 220.3
+    ? /ST_t-channel_top_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 55961000
+      nfiles: 61
+      size_gb: 127.1
+    ? /ST_t-channel_top_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 63073000
+      nfiles: 66
+      size_gb: 143.5
+    ? /ST_t-channel_top_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 129903000
+      nfiles: 136
+      size_gb: 302.0
+    ? /ST_t-channel_top_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 178756000
+      nfiles: 169
+      size_gb: 410.4
+    ? /ST_tW_antitop_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2197396
+      nfiles: 4
+      size_gb: 6.0
+    ? /ST_tW_antitop_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2554000
+      nfiles: 4
+      size_gb: 7.0
+    ? /ST_tW_antitop_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 5674000
+      nfiles: 9
+      size_gb: 15.9
+    ? /ST_tW_antitop_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 7749000
+      nfiles: 12
+      size_gb: 21.5
+    ? /ST_tW_top_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 2300000
+      nfiles: 6
+      size_gb: 6.3
+    ? /ST_tW_top_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2491000
+      nfiles: 4
+      size_gb: 6.9
+    ? /ST_tW_top_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 5649000
+      nfiles: 9
+      size_gb: 15.9
+    ? /ST_tW_top_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 7956000
+      nfiles: 15
+      size_gb: 22.1
+  TTbar:
+    /TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM:
+      nevents: 37402000
+      nfiles: 54
+      size_gb: 111.4
+    /TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v2/NANOAODSIM:
+      nevents: 43630000
+      nfiles: 63
+      size_gb: 130.3
+    /TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v2/NANOAODSIM:
+      nevents: 106724000
+      nfiles: 141
+      size_gb: 326.4
+    /TTTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v2/NANOAODSIM:
+      nevents: 146010000
+      nfiles: 169
+      size_gb: 441.3
+    /TTToHadronic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM:
+      nevents: 97600000
+      nfiles: 117
+      size_gb: 301.5
+    /TTToHadronic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v2/NANOAODSIM:
+      nevents: 108556000
+      nfiles: 136
+      size_gb: 336.4
+    /TTToHadronic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v2/NANOAODSIM:
+      nevents: 235719999
+      nfiles: 308
+      size_gb: 745.0
+    /TTToHadronic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v2/NANOAODSIM:
+      nevents: 343248000
+      nfiles: 407
+      size_gb: 1070.0
+    ? /TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v2/NANOAODSIM
+    : nevents: 132075000
+      nfiles: 166
+      size_gb: 404.9
+    /TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v2/NANOAODSIM:
+      nevents: 144974000
+      nfiles: 185
+      size_gb: 445.8
+    /TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v2/NANOAODSIM:
+      nevents: 355332000
+      nfiles: 398
+      size_gb: 1115.8
+    /TTToSemiLeptonic_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v2/NANOAODSIM:
+      nevents: 460133000
+      nfiles: 589
+      size_gb: 1425.2
+  WJetsToLNu_LHEFilterPtW:
+    ? /WJetsToLNu_LHEFilterPtW-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 5353117
+      nfiles: 10
+      size_gb: 16.0
+    ? /WJetsToLNu_LHEFilterPtW-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 4509198
+      nfiles: 9
+      size_gb: 13.5
+    ? /WJetsToLNu_LHEFilterPtW-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 10077304
+      nfiles: 18
+      size_gb: 30.6
+    ? /WJetsToLNu_LHEFilterPtW-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 10006565
+      nfiles: 15
+      size_gb: 30.1
+    ? /WJetsToLNu_LHEFilterPtW-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2662640
+      nfiles: 5
+      size_gb: 8.8
+    ? /WJetsToLNu_LHEFilterPtW-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2271707
+      nfiles: 4
+      size_gb: 7.5
+    ? /WJetsToLNu_LHEFilterPtW-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 4974974
+      nfiles: 10
+      size_gb: 16.7
+    ? /WJetsToLNu_LHEFilterPtW-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 4972591
+      nfiles: 9
+      size_gb: 16.5
+    ? /WJetsToLNu_LHEFilterPtW-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 548749
+      nfiles: 2
+      size_gb: 2.0
+    ? /WJetsToLNu_LHEFilterPtW-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 462288
+      nfiles: 1
+      size_gb: 1.7
+    ? /WJetsToLNu_LHEFilterPtW-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 996772
+      nfiles: 2
+      size_gb: 3.6
+    ? /WJetsToLNu_LHEFilterPtW-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 1006318
+      nfiles: 3
+      size_gb: 3.6
+  WJetsToLNu_Pt:
+    ? /WJetsToLNu_Pt-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 244576444
+      nfiles: 239
+      size_gb: 541.2
+    ? /WJetsToLNu_Pt-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 224992506
+      nfiles: 211
+      size_gb: 498.6
+    ? /WJetsToLNu_Pt-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 459012219
+      nfiles: 446
+      size_gb: 1042.4
+    ? /WJetsToLNu_Pt-100To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 481151997
+      nfiles: 452
+      size_gb: 1075.0
+    ? /WJetsToLNu_Pt-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 54767905
+      nfiles: 71
+      size_gb: 163.7
+    ? /WJetsToLNu_Pt-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 45945573
+      nfiles: 63
+      size_gb: 137.7
+    ? /WJetsToLNu_Pt-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 102604371
+      nfiles: 132
+      size_gb: 311.8
+    ? /WJetsToLNu_Pt-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 104848346
+      nfiles: 124
+      size_gb: 315.6
+    ? /WJetsToLNu_Pt-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 5795597
+      nfiles: 11
+      size_gb: 19.1
+    ? /WJetsToLNu_Pt-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 5425860
+      nfiles: 11
+      size_gb: 18.0
+    ? /WJetsToLNu_Pt-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 11669137
+      nfiles: 17
+      size_gb: 39.1
+    ? /WJetsToLNu_Pt-400To600_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 12404441
+      nfiles: 20
+      size_gb: 41.3
+    ? /WJetsToLNu_Pt-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2103286
+      nfiles: 5
+      size_gb: 7.5
+    ? /WJetsToLNu_Pt-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 1794895
+      nfiles: 4
+      size_gb: 6.4
+    ? /WJetsToLNu_Pt-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 3680608
+      nfiles: 7
+      size_gb: 13.3
+    ? /WJetsToLNu_Pt-600ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 3740289
+      nfiles: 9
+      size_gb: 13.5
+  WW:
+    ? /WWTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 20071678
+      nfiles: 20
+      size_gb: 41.7
+    /WWTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 19976139
+      nfiles: 20
+      size_gb: 41.5
+    /WWTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 39931603
+      nfiles: 40
+      size_gb: 85.2
+    /WWTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 40169216
+      nfiles: 43
+      size_gb: 84.6
+    /WWTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM:
+      nevents: 3018000
+      nfiles: 4
+      size_gb: 6.0
+    /WWTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 2900000
+      nfiles: 5
+      size_gb: 5.8
+    /WWTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 7098000
+      nfiles: 8
+      size_gb: 14.7
+    /WWTo2L2Nu_TuneCP5_13TeV-powheg-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 9994000
+      nfiles: 10
+      size_gb: 20.4
+  WZ:
+    ? /WZTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 3701521
+      nfiles: 7
+      size_gb: 8.1
+    /WZTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 3690271
+      nfiles: 6
+      size_gb: 8.1
+    /WZTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 7345742
+      nfiles: 10
+      size_gb: 16.5
+    /WZTo1L1Nu2Q_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 7395487
+      nfiles: 9
+      size_gb: 16.4
+    ? /WZTo1L3Nu_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 1235577
+      nfiles: 2
+      size_gb: 2.2
+    /WZTo1L3Nu_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 1229946
+      nfiles: 2
+      size_gb: 2.2
+    /WZTo1L3Nu_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 2481654
+      nfiles: 4
+      size_gb: 4.5
+    /WZTo1L3Nu_4f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 2497292
+      nfiles: 5
+      size_gb: 4.5
+    ? /WZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 15678816
+      nfiles: 17
+      size_gb: 35.8
+    /WZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 13526954
+      nfiles: 21
+      size_gb: 30.9
+    /WZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 29091996
+      nfiles: 30
+      size_gb: 68.3
+    /WZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 28576996
+      nfiles: 32
+      size_gb: 66.3
+    ? /WZTo2Q2Nu_4f_TuneCP5_13TeV-amcatnloFXFX-madspin-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2718497
+      nfiles: 6
+      size_gb: 4.8
+    ? /WZTo2Q2Nu_4f_TuneCP5_13TeV-amcatnloFXFX-madspin-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 2191743
+      nfiles: 3
+      size_gb: 3.8
+    ? /WZTo2Q2Nu_4f_TuneCP5_13TeV-amcatnloFXFX-madspin-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 5051850
+      nfiles: 7
+      size_gb: 9.1
+    ? /WZTo2Q2Nu_4f_TuneCP5_13TeV-amcatnloFXFX-madspin-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 5014621
+      nfiles: 6
+      size_gb: 8.9
+    /WZTo3LNu_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM:
+      nevents: 9646060
+      nfiles: 11
+      size_gb: 19.5
+    /WZTo3LNu_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 10441724
+      nfiles: 12
+      size_gb: 21.2
+    /WZTo3LNu_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 10339582
+      nfiles: 14
+      size_gb: 21.7
+    /WZTo3LNu_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 9821283
+      nfiles: 13
+      size_gb: 20.4
+  ZJetsToNuNu:
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 19822509
+      nfiles: 20
+      size_gb: 34.0
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 19295443
+      nfiles: 19
+      size_gb: 33.1
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 37929695
+      nfiles: 35
+      size_gb: 66.8
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 37409365
+      nfiles: 34
+      size_gb: 64.8
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 9616687
+      nfiles: 10
+      size_gb: 18.1
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 9182520
+      nfiles: 10
+      size_gb: 17.3
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 18745873
+      nfiles: 20
+      size_gb: 36.0
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 18365039
+      nfiles: 20
+      size_gb: 35.0
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 785230
+      nfiles: 2
+      size_gb: 1.5
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 810867
+      nfiles: 2
+      size_gb: 1.6
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 1683486
+      nfiles: 4
+      size_gb: 3.4
+    ? /Z1JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 1620546
+      nfiles: 3
+      size_gb: 3.2
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 42154295
+      nfiles: 46
+      size_gb: 88.3
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 42184787
+      nfiles: 37
+      size_gb: 88.5
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 84045021
+      nfiles: 93
+      size_gb: 180.2
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-150To250_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 83255454
+      nfiles: 84
+      size_gb: 175.7
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 37383916
+      nfiles: 47
+      size_gb: 91.4
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 40464278
+      nfiles: 45
+      size_gb: 99.1
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 73230297
+      nfiles: 84
+      size_gb: 182.0
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-250To400_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 77428402
+      nfiles: 93
+      size_gb: 190.2
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 5714283
+      nfiles: 10
+      size_gb: 15.4
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM
+    : nevents: 5860253
+      nfiles: 8
+      size_gb: 15.8
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM
+    : nevents: 11739905
+      nfiles: 15
+      size_gb: 32.0
+    ? /Z2JetsToNuNu_M-50_LHEFilterPtZ-400ToInf_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM
+    : nevents: 11321793
+      nfiles: 17
+      size_gb: 30.7
+  ZZ:
+    /ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM:
+      nevents: 16862000
+      nfiles: 18
+      size_gb: 30.4
+    /ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 15928000
+      nfiles: 16
+      size_gb: 28.8
+    /ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 40839000
+      nfiles: 38
+      size_gb: 76.4
+    /ZZTo2L2Nu_TuneCP5_13TeV_powheg_pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 56886000
+      nfiles: 53
+      size_gb: 105.3
+    ? /ZZTo2Nu2Q_5f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 2476951
+      nfiles: 4
+      size_gb: 4.2
+    /ZZTo2Nu2Q_5f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 2468807
+      nfiles: 4
+      size_gb: 4.2
+    /ZZTo2Nu2Q_5f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 4934394
+      nfiles: 8
+      size_gb: 8.7
+    /ZZTo2Nu2Q_5f_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 4950564
+      nfiles: 7
+      size_gb: 8.6
+    ? /ZZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 16060738
+      nfiles: 18
+      size_gb: 36.7
+    /ZZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL16NanoAODv15-150X_mcRun2_asymptotic_v1-v1/NANOAODSIM:
+      nevents: 13740600
+      nfiles: 18
+      size_gb: 31.5
+    /ZZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL17NanoAODv15-150X_mc2017_realistic_v1-v1/NANOAODSIM:
+      nevents: 29521496
+      nfiles: 36
+      size_gb: 69.5
+    /ZZTo2Q2L_mllmin4p0_TuneCP5_13TeV-amcatnloFXFX-pythia8/RunIISummer20UL18NanoAODv15-150X_mc2018_realistic_v1-v1/NANOAODSIM:
+      nevents: 29357938
+      nfiles: 35
+      size_gb: 68.3
+data:
+  EGamma:
+    /EGamma/Run2018A-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 339013231
+      nfiles: 307
+      size_gb: 515.7
+    /EGamma/Run2018B-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 153822427
+      nfiles: 123
+      size_gb: 239.9
+    /EGamma/Run2018C-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 147827904
+      nfiles: 153
+      size_gb: 234.8
+    /EGamma/Run2018D-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 750969448
+      nfiles: 554
+      size_gb: 1160.1
+  MET:
+    /MET/Run2016B-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 583427
+      nfiles: 1
+      size_gb: 0.6
+    /MET/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 17381222
+      nfiles: 22
+      size_gb: 22.5
+    /MET/Run2016D-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 20947429
+      nfiles: 23
+      size_gb: 31.2
+    /MET/Run2016E-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 22348402
+      nfiles: 27
+      size_gb: 34.2
+    /MET/Run2016F-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 11936579
+      nfiles: 15
+      size_gb: 17.9
+    /MET/Run2016F-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 1383250
+      nfiles: 6
+      size_gb: 2.0
+    /MET/Run2016G-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 26974131
+      nfiles: 30
+      size_gb: 40.0
+    /MET/Run2016H-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 39773485
+      nfiles: 44
+      size_gb: 55.8
+    /MET/Run2017B-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 51623474
+      nfiles: 48
+      size_gb: 42.4
+    /MET/Run2017C-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 115906496
+      nfiles: 89
+      size_gb: 103.3
+    /MET/Run2017D-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 20075033
+      nfiles: 24
+      size_gb: 26.9
+    /MET/Run2017E-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 71418865
+      nfiles: 77
+      size_gb: 96.9
+    /MET/Run2017F-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 177521562
+      nfiles: 187
+      size_gb: 235.7
+    /MET/Run2018A-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 52759851
+      nfiles: 46
+      size_gb: 75.8
+    /MET/Run2018B-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 29714277
+      nfiles: 26
+      size_gb: 42.2
+    /MET/Run2018C-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 31144738
+      nfiles: 30
+      size_gb: 47.7
+    /MET/Run2018D-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 160196364
+      nfiles: 187
+      size_gb: 291.7
+  SingleElectron:
+    /SingleElectron/Run2016B-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 1422819
+      nfiles: 2
+      size_gb: 1.9
+    /SingleElectron/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 97180676
+      nfiles: 97
+      size_gb: 135.5
+    /SingleElectron/Run2016D-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 148167727
+      nfiles: 123
+      size_gb: 202.0
+    /SingleElectron/Run2016E-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 117269446
+      nfiles: 105
+      size_gb: 165.9
+    /SingleElectron/Run2016F-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 61735326
+      nfiles: 64
+      size_gb: 85.9
+    /SingleElectron/Run2016F-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 8858206
+      nfiles: 11
+      size_gb: 12.1
+    /SingleElectron/Run2016G-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 153363109
+      nfiles: 128
+      size_gb: 212.3
+    /SingleElectron/Run2016H-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 129021893
+      nfiles: 123
+      size_gb: 183.7
+    /SingleElectron/Run2017B-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 60537490
+      nfiles: 49
+      size_gb: 74.0
+    /SingleElectron/Run2017C-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 136637888
+      nfiles: 103
+      size_gb: 189.3
+    /SingleElectron/Run2017D-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 51526521
+      nfiles: 64
+      size_gb: 70.1
+    /SingleElectron/Run2017E-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 102122055
+      nfiles: 96
+      size_gb: 144.3
+    /SingleElectron/Run2017F-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 128467223
+      nfiles: 117
+      size_gb: 186.9
+  SingleMuon:
+    /SingleMuon/Run2016B-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 2789243
+      nfiles: 4
+      size_gb: 2.9
+    /SingleMuon/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 67441308
+      nfiles: 64
+      size_gb: 80.3
+    /SingleMuon/Run2016D-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 98017996
+      nfiles: 82
+      size_gb: 115.1
+    /SingleMuon/Run2016E-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 90984718
+      nfiles: 79
+      size_gb: 108.5
+    /SingleMuon/Run2016F-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 57465359
+      nfiles: 56
+      size_gb: 68.8
+    /SingleMuon/Run2016F-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 8024195
+      nfiles: 8
+      size_gb: 9.5
+    /SingleMuon/Run2016G-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 149916849
+      nfiles: 122
+      size_gb: 179.0
+    /SingleMuon/Run2016H-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 174035164
+      nfiles: 132
+      size_gb: 207.8
+    /SingleMuon/Run2017B-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 136231038
+      nfiles: 109
+      size_gb: 145.8
+    /SingleMuon/Run2017C-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 165652756
+      nfiles: 165
+      size_gb: 196.3
+    /SingleMuon/Run2017D-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 70319399
+      nfiles: 76
+      size_gb: 83.3
+    /SingleMuon/Run2017E-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 154618774
+      nfiles: 127
+      size_gb: 190.6
+    /SingleMuon/Run2017F-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 242140980
+      nfiles: 236
+      size_gb: 303.2
+    /SingleMuon/Run2018A-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 241600265
+      nfiles: 165
+      size_gb: 303.3
+    /SingleMuon/Run2018B-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 119876473
+      nfiles: 108
+      size_gb: 150.8
+    /SingleMuon/Run2018C-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 110032072
+      nfiles: 96
+      size_gb: 140.4
+    /SingleMuon/Run2018D-UL2018_NanoAODv15-v2/NANOAOD:
+      nevents: 513884680
+      nfiles: 371
+      size_gb: 648.7
+  SinglePhoton:
+    /SinglePhoton/Run2016B-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 13119462
+      nfiles: 11
+      size_gb: 13.5
+    /SinglePhoton/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 23147235
+      nfiles: 25
+      size_gb: 36.3
+    /SinglePhoton/Run2016D-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 29801360
+      nfiles: 29
+      size_gb: 49.2
+    /SinglePhoton/Run2016E-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 22277844
+      nfiles: 24
+      size_gb: 41.5
+    /SinglePhoton/Run2016F-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 12806145
+      nfiles: 23
+      size_gb: 23.9
+    /SinglePhoton/Run2016F-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 1860761
+      nfiles: 4
+      size_gb: 3.4
+    /SinglePhoton/Run2016G-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 33288854
+      nfiles: 43
+      size_gb: 62.8
+    /SinglePhoton/Run2016H-UL2016_NanoAODv15-v1/NANOAOD:
+      nevents: 35035661
+      nfiles: 40
+      size_gb: 67.1
+    /SinglePhoton/Run2017B-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 15950935
+      nfiles: 20
+      size_gb: 27.8
+    /SinglePhoton/Run2017C-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 42182948
+      nfiles: 55
+      size_gb: 67.5
+    /SinglePhoton/Run2017D-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 9753462
+      nfiles: 13
+      size_gb: 19.0
+    /SinglePhoton/Run2017E-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 19011446
+      nfiles: 32
+      size_gb: 38.5
+    /SinglePhoton/Run2017F-UL2017_NanoAODv15-v1/NANOAOD:
+      nevents: 29783015
+      nfiles: 46
+      size_gb: 60.4
+signal:
+  DarkHiggsToWW_mini:
+    ? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 3
+      size_gb: 4.0
+    ? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 6
+      size_gb: 5.5
+    ? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 17
+      size_gb: 5.4
+    ? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 6
+      size_gb: 5.3
+    ? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 4.2
+    ? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 97400
+      nfiles: 22
+      size_gb: 5.3
+    ? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 10
+      size_gb: 5.6
+    ? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 5.6
+    ? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 3
+      size_gb: 4.2
+    ? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 99000
+      nfiles: 15
+      size_gb: 5.7
+    ? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 7
+      size_gb: 5.6
+    ? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 15
+      size_gb: 5.5
+    ? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 99000
+      nfiles: 3
+      size_gb: 4.3
+    ? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 17
+      size_gb: 6.0
+    ? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 10
+      size_gb: 5.8
+    ? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 98000
+      nfiles: 4
+      size_gb: 5.7
+    ? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v1/MINIAODSIM
+    : nevents: 100000
+      nfiles: 3
+      size_gb: 4.0
+    ? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 9
+      size_gb: 5.4
+    ? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 13
+      size_gb: 5.3
+    ? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 5.4
+    ? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 4
+      size_gb: 4.2
+    ? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 98700
+      nfiles: 21
+      size_gb: 5.3
+    ? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 4
+      size_gb: 5.4
+    ? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 5.6
+    ? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 6026000
+      nfiles: 103
+      size_gb: 214.6
+    ? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 6186000
+      nfiles: 101
+      size_gb: 242.3
+    ? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 6180000
+      nfiles: 123
+      size_gb: 245.4
+    ? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 6250000
+      nfiles: 105
+      size_gb: 224.3
+    ? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 6138000
+      nfiles: 100
+      size_gb: 242.2
+    ? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 1000
+      nfiles: 1
+      size_gb: 0.1
+    ? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 5389400
+      nfiles: 85
+      size_gb: 194.6
+    ? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 5360000
+      nfiles: 91
+      size_gb: 212.7
+    ? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 5558000
+      nfiles: 87
+      size_gb: 223.6
+    ? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 5600000
+      nfiles: 100
+      size_gb: 207.8
+    ? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 5568000
+      nfiles: 102
+      size_gb: 226.3
+    ? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 5334000
+      nfiles: 111
+      size_gb: 219.6
+    ? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 4902000
+      nfiles: 91
+      size_gb: 185.5
+    ? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 4934000
+      nfiles: 74
+      size_gb: 204.2
+    ? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 4740000
+      nfiles: 96
+      size_gb: 198.9
+    ? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 4776199
+      nfiles: 83
+      size_gb: 180.8
+    ? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 4770000
+      nfiles: 91
+      size_gb: 197.8
+    ? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 4950000
+      nfiles: 97
+      size_gb: 207.6
+    ? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 1870000
+      nfiles: 34
+      size_gb: 69.6
+    ? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 1870000
+      nfiles: 35
+      size_gb: 76.3
+    ? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 1908000
+      nfiles: 42
+      size_gb: 78.9
+  DarkHiggsToWW_nano:
+    ? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v4/NANOAODSIM
+    : nevents: 100000
+      nfiles: 2
+      size_gb: 0.2
+    ? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 0.3
+    ? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v4/NANOAODSIM
+    : nevents: 100000
+      nfiles: 2
+      size_gb: 0.3
+    ? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 99000
+      nfiles: 3
+      size_gb: 0.3
+    ? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v1/NANOAODSIM
+    : nevents: 100000
+      nfiles: 3
+      size_gb: 0.2
+    ? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 2
+      size_gb: 0.2
+  DarkHiggsToZZ_mini:
+    ? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 4
+      size_gb: 4.0
+    ? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 5.1
+    ? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 7
+      size_gb: 5.3
+    ? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 4
+      size_gb: 5.3
+    ? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 99000
+      nfiles: 7
+      size_gb: 4.2
+    ? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 17
+      size_gb: 5.6
+    ? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 12
+      size_gb: 5.4
+    ? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 7
+      size_gb: 5.5
+    ? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 4.2
+    ? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 95800
+      nfiles: 6
+      size_gb: 5.1
+    ? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 4
+      size_gb: 5.5
+    ? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 10
+      size_gb: 5.6
+    ? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 4.3
+    ? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 97000
+      nfiles: 13
+      size_gb: 5.7
+    ? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 6
+      size_gb: 5.7
+    ? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 5.7
+    ? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 4.0
+    ? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 98000
+      nfiles: 14
+      size_gb: 5.2
+    ? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 6
+      size_gb: 5.3
+    ? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 5.3
+    ? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+    : nevents: 95000
+      nfiles: 4
+      size_gb: 3.9
+    ? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+    : nevents: 99000
+      nfiles: 17
+      size_gb: 5.6
+    ? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v4/MINIAODSIM
+    : nevents: 100000
+      nfiles: 4
+      size_gb: 5.5
+    ? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+    : nevents: 100000
+      nfiles: 15
+      size_gb: 5.6
+    ? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 6007000
+      nfiles: 96
+      size_gb: 214.9
+    ? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 6041999
+      nfiles: 103
+      size_gb: 237.6
+    ? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 6082000
+      nfiles: 113
+      size_gb: 242.5
+    ? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 5600000
+      nfiles: 91
+      size_gb: 201.5
+    ? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 5472000
+      nfiles: 95
+      size_gb: 216.4
+    ? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 5334000
+      nfiles: 102
+      size_gb: 213.8
+    ? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 5461400
+      nfiles: 92
+      size_gb: 201.9
+    ? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 5552000
+      nfiles: 77
+      size_gb: 224.7
+    ? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 5530000
+      nfiles: 90
+      size_gb: 226.8
+    ? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 4902600
+      nfiles: 87
+      size_gb: 184.8
+    ? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 4934000
+      nfiles: 87
+      size_gb: 203.3
+    ? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 4712000
+      nfiles: 82
+      size_gb: 196.8
+    ? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 4886000
+      nfiles: 83
+      size_gb: 184.0
+    ? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 4934000
+      nfiles: 86
+      size_gb: 203.4
+    ? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 4769603
+      nfiles: 82
+      size_gb: 198.9
+    ? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+    : nevents: 1934400
+      nfiles: 41
+      size_gb: 71.8
+    ? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+    : nevents: 1886000
+      nfiles: 34
+      size_gb: 76.6
+    ? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+    : nevents: 1950000
+      nfiles: 49
+      size_gb: 80.2
+  DarkHiggsToZZ_nano:
+    ? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 4
+      size_gb: 0.2
+    ? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 99000
+      nfiles: 5
+      size_gb: 0.2
+    ? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 0.3
+    ? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 5
+      size_gb: 0.3
+    ? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 100000
+      nfiles: 8
+      size_gb: 0.2
+    ? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16NanoAODAPVv15-150X_mcRun2_asymptotic_preVFP_v1-v3/NANOAODSIM
+    : nevents: 95000
+      nfiles: 4
+      size_gb: 0.2

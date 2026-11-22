@@ -1,0 +1,6 @@
+env/
+external/
+*/results/
+__pycache__/
+*.root
+*.parquet

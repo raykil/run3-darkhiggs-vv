@@ -1,0 +1,71 @@
+# DAS wildcard query (or list of them); resolved names matching `exclude` (and always BTV/JME Nano) are dropped.
+# A query without a leading '/' is a primary-dataset pattern; the track's `mc_campaign` is appended.
+# Only the latest -vN of each dataset is kept, unless `all_versions` (PromptReco -vN are different run ranges).
+# Resolved by 01_samples/make_samples.py into common/samples_<track>.yaml
+run2:
+  mc_campaign: RunIISummer20UL*NanoAOD*v15-*150X*/NANOAODSIM
+  data:
+    MET:            {query: /MET/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
+    SingleMuon:     {query: /SingleMuon/Run201*-*UL201*_NanoAODv15-v*/NANOAOD, exclude: 'Run2017[GH]'}
+    SingleElectron: {query: /SingleElectron/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
+    EGamma:         {query: /EGamma/Run2018*-UL2018_NanoAODv15-v*/NANOAOD}
+    SinglePhoton:   {query: /SinglePhoton/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
+  signal:
+    # v15 only for UL16APV; other eras get private NanoAODv15 from these MiniAODv2 (D1)
+    DarkHiggsToWW_nano:  {query: /DarkHiggsToWW*/RunIISummer20UL*NanoAOD*v15*/NANOAODSIM}
+    DarkHiggsToZZ_nano:  {query: /DarkHiggsToZZ*/RunIISummer20UL*NanoAOD*v15*/NANOAODSIM}
+    DarkHiggsToWW_mini:  {query: /DarkHiggsToWW*/RunIISummer20UL*MiniAOD*v2*/MINIAODSIM}
+    DarkHiggsToZZ_mini:  {query: /DarkHiggsToZZ*/RunIISummer20UL*MiniAOD*v2*/MINIAODSIM}
+  background:  # D2
+    ZJetsToNuNu:             {query: Z*JetsToNuNu_M-50_LHEFilterPtZ-*_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8, exclude: PtZ-50To150}
+    WJetsToLNu_Pt:           {query: WJetsToLNu_Pt-*_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8}
+    WJetsToLNu_LHEFilterPtW: {query: WJetsToLNu_LHEFilterPtW-*_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8}
+    DYJetsToLL:              {query: DYJetsToLL_LHEFilterPtZ-*_MatchEWPDG20_TuneCP5_13TeV-amcatnloFXFX-pythia8, exclude: 'PtZ-(0To50|50To100)_'}
+    GJets:                   {query: GJets_HT-*_TuneCP5_13TeV-madgraphMLM-pythia8, exclude: HT-40To100}
+    TTbar:                   {query: TTTo*_TuneCP5_13TeV-powheg-pythia8, exclude: '_(hdamp|mtop|HT500|bbDPS|Custom|width)'}
+    SingleTop:
+      query:
+        - ST_t-channel_*_4f_InclusiveDecays_TuneCP5_13TeV-powheg-madspin-pythia8
+        - ST_tW_*_5f_inclusiveDecays_TuneCP5_13TeV-powheg-pythia8
+        - ST_s-channel_4f_leptonDecays_TuneCP5_13TeV-amcatnlo-pythia8
+    WW:  {query: WWTo*_TuneCP5_13TeV-*-pythia8, exclude: 4Q}
+    WZ:  {query: WZTo*_TuneCP5_13TeV-*-pythia8, exclude: '4Q|3LNu_mllmin'}
+    ZZ:  {query: ZZTo*_TuneCP5_13TeV*pythia8, exclude: '4L|4Q|4B|ZZTo2Q2Nu_'}
+    QCD: {query: QCD_HT*_TuneCP5_PSWeights_13TeV-madgraph-pythia8, exclude: 'HT(50to100|100to200)_'}
+    Higgs:
+      query:
+        - ZH_HToBB_ZToNuNu_M-125_TuneCP5_13TeV-powheg-pythia8
+        - W*H_HToBB_WToLNu_M-125_TuneCP5_13TeV-powheg-pythia8
+        - ttHTo*bb_M125_TuneCP5_13TeV-powheg-pythia8
+run3:
+  mc_campaign: RunIII2024Summer24NanoAODv15-150X*/NANOAODSIM  # no 2025 MC campaign in DAS yet
+  data:
+    JetMET_2024: {query: /JetMET*/Run2024*-MINIv6NANOv15-v*/NANOAOD}
+    Muon_2024:   {query: /Muon*/Run2024*-MINIv6NANOv15-v*/NANOAOD, exclude: MuonEG}
+    EGamma_2024: {query: /EGamma*/Run2024*-MINIv6NANOv15-v*/NANOAOD}
+    JetMET_2025: {query: /JetMET*/Run2025*-PromptReco-v*/NANOAOD, all_versions: true}
+    Muon_2025:   {query: /Muon*/Run2025*-PromptReco-v*/NANOAOD, exclude: 'MuonEG|MuonShower', all_versions: true}
+    EGamma_2025: {query: /EGamma*/Run2025*-PromptReco-v*/NANOAOD, all_versions: true}
+  # signal: private 13.6 TeV production (02_signal)
+  background:  # D2
+    ZJetsToNuNu: {query: Zto2Nu-2Jets_Bin-*J-PTNuNu-*_TuneCP5_13p6TeV_amcatnloFXFX-pythia8, exclude: PTNuNu-40to100}
+    WJetsToLNu:  {query: WtoLNu-2Jets_Bin-*J-PTLNu-*_TuneCP5_13p6TeV_amcatnloFXFX-pythia8, exclude: PTLNu-40to100}
+    DYJetsToLL:  {query: DYto2L-2Jets_Bin-MLL-50-PTLL-*_TuneCP5_13p6TeV_amcatnloFXFX-pythia8}
+    GJets:       {query: GJ-4Jets_Bin-HT-*-PTG-200_Par-dRGJ-0p25_TuneCP5_13p6TeV_madgraphMLM-pythia8}
+    TTbar:       {query: [TTto2L2Nu_TuneCP5_13p6TeV_powheg-pythia8, TTtoLNu2Q_TuneCP5_13p6TeV_powheg-pythia8, TTto4Q_TuneCP5_13p6TeV_powheg-pythia8]}
+    SingleTop:
+      query:
+        - T*Q*-t-channel-4FS_TuneCP5_13p6TeV_powheg-madspin-pythia8
+        - TWminusto*_TuneCP5_13p6TeV_powheg-pythia8
+        - TbarWplusto*_TuneCP5_13p6TeV_powheg-pythia8
+        - T*toLNu-s-channel_TuneCP5_13p6TeV_powheg-pythia8
+      exclude: '-DS_|_Par-'
+    WW:  {query: WWto*_TuneCP5_13p6TeV_powheg-pythia8, exclude: 4Q}
+    WZ:  {query: WZto*_TuneCP5_13p6TeV_powheg-pythia8, exclude: 4Q}
+    ZZ:  {query: ZZto*_TuneCP5_13p6TeV_powheg-pythia8, exclude: '4L|4Q|4B'}
+    QCD: {query: QCD-4Jets_Bin-HT-*_TuneCP5_13p6TeV_madgraphMLM-pythia8, exclude: 'HT-(40to70|70to100|100to200)_'}
+    Higgs:
+      query:
+        - ZH-Zto2Nu-Hto2B_Par-M-125_TuneCP5_13p6TeV_powhegMINLO-pythia8
+        - W*H-WtoLNu-Hto2B_Par-M-125_TuneCP5_13p6TeV_powhegMINLO-pythia8
+        - TTH-Hto*2B_Par-M-125_TuneCP5_13p6TeV_powheg-pythia8
