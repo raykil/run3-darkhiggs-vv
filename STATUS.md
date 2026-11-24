@@ -1,5 +1,29 @@
 # Status
 
+## Session 3 — 2026-11-21 (Phase 0, part 2)
+
+**Done**
+- Repo committed and pushed to `github.com/raykil/run3-darkhiggs-vv` (`main`).
+- `02_signal/`: private UL NanoAODv15 signal chain (D4): `nano_job.sh` (cmsDriver from McM `NPS-RunIISummer20UL16NanoAODAPVv15-00001`, per-era GTs from the central UL16/17/18 v15 requests), `submit_nano.py` (one condor job per MiniAOD file), `compare_nano.py`.
+- **Closure:** private NANO on UL16APV `DarkHiggsToWW_mZp1000_ms200` MiniAOD vs central v15, 300 events: 1717/1720 branches bit-identical; only jet `area` differs (random ghosts).
+- FastSim test (UL18 `scanZpChi_ms161`, `--fast`, 300 events): runs; GloParT3 and `GenModel_*` present. **No `HLT_*`/`L1_*`/`TrigObj`/`L1PreFiringWeight`**: the UL FastSim MiniAOD has no trigger simulation (central v9 FastSim NANO also has none).
+- First submission (cluster 1987284) removed: all 9 UL17 `DarkHiggsToWW_mZp1000_ms200` jobs failed to open input via `cmsxrootd.fnal.gov` (site behind it refused, file readable elsewhere). `nano_job.sh` now retries via the global and EU redirectors; resubmitted as 1987285, which failed TLS auth at UNL/UCL (stale worker CA certs); `nano_job.sh` now uses the OASIS CA certs from /cvmfs; resubmitted as 1987286.
+- **Fixed-point NANO done** (cluster 1987286): 360/360 jobs OK; 36/36 datasets with NANO events = MiniAOD events (3.57 M events, 9.2 GB) in `/groups/cjessop/users/jkil/darkhiggs/02_signal/nano_ul/<dataset>/<era>/`.
+
+**Production scope** (UL16/17/18; UL16APV fixed points are central v15, scans have no UL16APV):
+
+| Set | Datasets | Jobs | Events | MiniAOD in | NANO out (≈ 2.5 kB/ev) | CPU (0.29 s/ev) |
+|---|---|---|---|---|---|---|
+| Fixed points (FullSim) | 36 | 360 | 3.6 M | 0.2 TB | 9 GB | ≈ 0.3 k core-h |
+| Scans (FastSim, 0.45 s/ev) | 39 | 3242 | 184 M | 7.2 TB | 460 GB | ≈ 23 k core-h |
+
+**Running**: condor cluster **1987287**, FastSim scan NANO (user-approved), 3242 jobs capped at 75 × 4 cores (`max_materialize`), ≈ 4 days (first job: 16k events in 39 min, 6.9 ev/s per job, output 2.2 kB/ev, all events + GloParT3 + 62 `GenModel_*` branches) → `/groups/cjessop/users/jkil/darkhiggs/02_signal/nano_ul/` (task `scans.jobs`/`scans.sub`; fixed points in `fixed.*`). **Proxy expires 2026-11-24 ≈ 07:46 EST**: user must renew (`voms-proxy-init --voms cms --valid 192:00`) before then.
+
+**Next**
+- Check cluster 1987287 (first FastSim output, then per-dataset event counts vs MiniAOD).
+- Lumi (brilcalc), `GenModel` scan-point parsing, McM cards, gen-level s-boost / ΔR(V,V) study.
+- Combine v10 build (condor job, ≥ 8 GB).
+
 ## Session 2 — 2026-11-21 (Phase 0, part 1)
 
 **Done**
@@ -29,6 +53,7 @@
 - Combine v10 build (condor job, ≥ 8 GB).
 
 **Open questions**
+- FastSim scans have no trigger bits: apply the measured p_T^miss-trigger efficiency (vs U) as a weight, and FastSim-vs-FullSim corrections from the fixed points. UL16/17 scans also need L1 prefiring weights from the jet/photon maps.
 - MET v15 has 852 M events vs 888 M in v9 (−4%); check per-era completeness against the golden JSON with brilcalc.
 - `WJetsToLNu_Pt-*` vs `LHEFilterPtW-*` overlap in 250–∞: stitch or choose one. Both are kept as separate groups in `samples_run2.yaml`.
 - Run 3: no 2025 MC in DAS (2024 MC used for 2025, D3). Is Run2025B in the golden JSON?
