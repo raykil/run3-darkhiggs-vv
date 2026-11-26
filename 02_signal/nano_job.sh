@@ -26,4 +26,5 @@ for redirector in cmsxrootd.fnal.gov cms-xrd-global.cern.ch xrootd-cms.infn.it; 
     --filein "root://$redirector/$lfn" --fileout "file:$outfile" -n $nevents --nThreads ${NTHREADS:-1} --python_filename nano_cfg.py --no_exec
   cmsRun nano_cfg.py && exit 0
 done
+rm -f "$outfile"  # no output → transfer fails → job held, instead of shipping a partial file
 exit 1

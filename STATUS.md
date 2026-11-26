@@ -1,5 +1,20 @@
 # Status
 
+## Session 4 — 2026-11-26 (Phase 0, part 3)
+
+**Done**
+- Cluster 1987287 (FastSim scan NANO): 3240/3242 jobs done. Per-dataset NANO vs MiniAOD event check (75 datasets): 71 match.
+- **Bug:** when every redirector failed mid-file, `nano_job.sh` exited 1 but left the partial `out.root`, which condor transferred as the final output. Two files hit (xrootd read timeouts at T2_IT_Pisa/Bari): UL17 WW `scanZpChi_ms183` `3796ED77…` (60300/64000 events), UL17 ZZ `scanZpChi_ms200` `BD4A5014…` (900/64000). `nano_job.sh` now deletes the output on failure, so the job goes on hold instead. Partial files deleted; jobs resubmitted as cluster **1987811** (`retry.sub`/`retry.jobs`).
+- Released 1987287.1638 (UL18 WW `scanZpChi_ms500`, held since 11-24: input open timed out at all three redirectors).
+- Proxy renewed (valid until ≈ 2026-11-30 09:00 EST).
+
+**Running**: 1987287.1638, 1987287.3170 (UL17 ZZ `scanZps`, slow at ≈ 2.5 ev/s), 1987811.0–1.
+
+**Next**
+- When these 4 jobs finish, rerun the per-dataset event check (expect 75/75).
+- Lumi (brilcalc), `GenModel` scan-point parsing, McM cards, gen-level s-boost / ΔR(V,V) study.
+- Combine v10 build (condor job, ≥ 8 GB).
+
 ## Session 3 — 2026-11-21 (Phase 0, part 2)
 
 **Done**
