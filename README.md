@@ -1,12 +1,12 @@
-# Search for dark matter produced with a dark Higgs boson decaying to W⁺W⁻ / ZZ in the fully hadronic final state (CMS)
+# Search for dark matter produced with a dark Higgs boson decaying to W⁺W⁻ / ZZ in the fully hadronic final state
 
 **Status:** proposal (session 1, 2026-11-19). No code yet. This README is the analysis plan and the operating manual for the sessions that follow.
 
 | | |
 |---|---|
 | Signal | q q̄ → Z′ → χχ s (dark-Higgs-strahlung), s → W⁺W⁻ / ZZ → 4 quarks |
-| Final state | Large p_T^miss + one 4-prong large-R jet (merged) **or** two 2-prong V jets (split), no leptons |
-| Data | **Track A:** Run 2 UL (138 fb⁻¹, central signal MC exists). **Track B:** Run 3 2024–2025 (NanoAODv15, GloParT3; private signal) |
+| Final state | - Large MET + one 4 or 3-prong FJ + 0 lep, OR<br>- Large MET+ two 2-prong FJ + 0 lep |
+| Data | - **Track A:** Run 2 UL (138 fb⁻¹, central signal MC exists). <br>- **Track B:** Run 3 2024–2025 (NanoAODv15, GloParT3; private signal) |
 | Key tools | Run 2: ParticleNet / DeepAK8-MD H→4q. Run 3: GloParT3 `XWW4q`/`XWW3q` classes + mass regression<br>Monojet-style simultaneous SR+CR fit with NLO QCD+EW V+jets transfer factors<br>Parametric NN in (m_s, m_Z′) |
 | Deliverables | First CMS fully hadronic dark-Higgs → VV limits in the (m_Z′, m_s) and (m_Z′, m_χ) planes; Run 2 + Run 3 combination; relic-density and direct-detection context |
 
@@ -40,7 +40,7 @@ Benchmark: g_q = 0.25, g_χ = 1, θ = 0.01, m_χ = 200 GeV, as used by ATLAS and
 ### 1.2 Why the fully hadronic channel
 
 - **Largest branching fraction.** B(VV → 4q) ≈ 0.46 (WW) / 0.49 (ZZ). In the central UL `DarkHiggsToWW` sample checked, 43.7% of events have no lepton from W decay.
-- **Boost is natural.** The s recoils against the χχ system. For high m_Z′, both V decays merge into one large-R jet with mass m_s. At moderate boost they form two separated V jets.
+- **Boost is moderate.** The s recoils against the χχ system, but for p_T^miss > 250 GeV its median p_T is only 300–550 GeV, almost independent of m_Z′ (gen-level study, `02_signal/gen_topology.py`). All four quarks fall inside one AK8 jet in ≤ 45% of 4q events, at least three in 20–80%. For m_s ≳ 300 GeV the two V's also appear as two separate V jets (≤ 25%).
 - **Taggers built for this topology.** GloParT3 (Run 3 NanoAODv15) has explicit X→WW→4q and 3q classes and a regressed mass. This tagging did not exist for the ATLAS 2021 result.
 - **Data-driven backgrounds.** The backgrounds (Z(νν)+jets, lost-lepton W+jets and tt̄) can be constrained in situ with the CMS monojet control-region machinery.
 
@@ -60,7 +60,7 @@ CMS mono-h(bb̄) (PRD 113 (2026) 092016, arXiv:2601.11330) targets the SM Higgs 
 - **The first CMS 0ℓ dark-Higgs → VV search**, orthogonal by lepton veto to CMS EXO-21-012. That makes a later CMS-wide combination straightforward.
 - **W⁺W⁻ and ZZ both explicit.** Central UL samples exist for both. ZZ → qq̄νν̄ also feeds a single V-jet + p_T^miss topology.
 - **Run 3 tagging.** The GloParT3 4-prong and 3-prong classes, the top classes as anti-tag, and `massCorrGeneric` / `massCorrX2p` regression. Branches were checked directly in 2024 JetMET NanoAODv15.
-- **Merged + split topologies.** These give coverage from m_s ≈ 160 to 500 GeV and down to m_Z′ ≈ 500 GeV.
+- **Merged (4- and 3-prong) + split topologies.** These cover m_s ≈ 160–400 GeV (the range of the UL scans) down to m_Z′ ≈ 500 GeV.
 - **Luminosity.** Run 2 (138 fb⁻¹) plus Run 3 2024–2025 is about 2× the ATLAS 0ℓ dataset.
 - **Extension (Phase 9):** a lepton-in-jet ℓνqq category using GloParT3 `XWWqqev`/`XWWqqmv`. It targets the boosted regime where an isolated-lepton selection loses efficiency, and is included only if it beats EXO-21-012 there.
 
@@ -128,8 +128,8 @@ POG recommendations per era apply. † marks thresholds fixed by optimisation or
 | Object | Selection |
 |---|---|
 | **Large-R jets** | AK8 PUPPI (`FatJet`), p_T > 200 GeV, \|η\| < 2.5, tight ID<br>Mass: Run 3 GloParT3 regressed (`massCorrGeneric` vs `massCorrX2p`, picked by s-peak resolution); Run 2 m_SD / ParticleNet mass |
-| **s candidate, merged (M)** | Leading-D_4q AK8 jet with p_T > 250 GeV † |
-| **s candidate, split (S)** | Two V-tagged AK8 jets (each with m_reg in the W/Z window) with m_JJ ≈ m_s and ΔR(J₁,J₂) < 1.6 †. Priority M > S. |
+| **s candidate, merged (M)** | Leading-D_4q AK8 jet with p_T > 250 GeV †. Jets with 3 of the 4 quarks count: full containment keeps ≤ 45% of signal, 3 of 4 keeps 20–80%, as much as a fully contained AK15 jet (no tagger exists for AK15). |
+| **s candidate, split (S)** | Two V-tagged AK8 jets (each with m_reg in the W/Z window) with m_JJ ≈ m_s and ΔR(J₁,J₂) < 2.0 † (keeps ≥ 90% of split signal up to m_s = 400 GeV; 1.6 keeps 60–70% there). Relevant for m_s ≳ 300 GeV. Priority M > S. |
 | **AK4 jets** | PUPPI (Run 3) / CHS (Run 2), p_T > 30 GeV, \|η\| < 4.7, tight ID<br>Run 3 jet veto maps; 2018 HEM veto; L1 prefiring weights (2016–17) |
 | **b tagging** | AK4 jets with ΔR(j, s-jet) > 0.8 and \|η\| < 2.5<br>DeepJet (Run 2) / UParT (2024+), medium WP<br>Veto in SR and V CRs; ≥ 1 tag in top CRs |
 | **Electrons** | Veto: cut-based veto, p_T > 10 GeV<br>CR tight: cut-based tight / MVA WP80, p_T > 40 GeV † |
@@ -142,7 +142,7 @@ POG recommendations per era apply. † marks thresholds fixed by optimisation or
 **Tagger discriminants:**
 - **Run 3, 4-prong:** D_4q = (XWW4q + XWW3q) / (XWW4q + XWW3q + QCD + Σ Top). The X classes are trained on a broad resonance-mass spectrum, so D_4q is approximately mass-decorrelated. The residual correlation is checked with DDT-style maps.
 - **Run 3, V tag (split):** GloParT3 `WvsQCD` / `withMass{W,Z}vsQCD`.
-- **Run 2:** candidates are ParticleNet `H4qvsQCD`, DeepAK8-MD `H4qvsQCD`, and τ₄/τ₂ with DDT. ParticleNet `W/ZvsQCD` (official UL SFs exist) is used for the split category. The winner is chosen on Asimov limits. Rerunning GloParT3 on UL MiniAOD is a costed option only.
+- **Run 2:** candidates are ParticleNet `H4qvsQCD`, DeepAK8-MD `H4qvsQCD`, and τ₄/τ₂ with DDT. ParticleNet `W/ZvsQCD` (official UL SFs exist) is used for the split category. None has an explicit 3-prong class, so 3-prong signal acceptance is part of the comparison. The winner is chosen on Asimov limits. Rerunning GloParT3 on UL MiniAOD is a costed option only.
 
 ---
 

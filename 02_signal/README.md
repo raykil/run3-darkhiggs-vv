@@ -18,4 +18,13 @@ env/bin/python 02_signal/compare_nano.py private.root \
 env/bin/python 02_signal/submit_nano.py <outdir> fixed --match _mZp
 env/bin/python 02_signal/submit_nano.py <outdir> scans --match _scan --max-jobs 75   # 300 cores
 condor_submit <outdir>/<name>.sub
+
+# scan points: events and Σ genWeight per sample, era and (mZp, mhs, mChi) → common/scan_points_run2.csv (≈ 17 min)
+env/bin/python 02_signal/scan_points.py <outdir>/scans.jobs
+
+# generator provenance (McM + ReqMgr2, needs a proxy): GEN request, points, gridpack per MiniAOD → common/signal_gen_run2.yaml
+env/bin/python 02_signal/mcm_cards.py /groups/cjessop/users/jkil/darkhiggs/mcm
+
+# gen-level topology map (merged/split fractions, s pT, ΔR(V,V) per point; UL17, 15 files per scan, ≈ 4 min)
+env/bin/python 02_signal/gen_topology.py <outdir>/scans.jobs 15   # → 02_signal/results/
 ```

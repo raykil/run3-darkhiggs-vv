@@ -1,0 +1,14 @@
+UL16APV:
+  lumi_fb: 19.502
+  golden_json: /cvmfs/cms-griddata.cern.ch/cat/metadata/DC/Collisions16/2026-05-28/13TeV/Legacy_2016/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt
+UL16:
+  lumi_fb: 16.812
+  golden_json: /cvmfs/cms-griddata.cern.ch/cat/metadata/DC/Collisions16/2026-05-28/13TeV/Legacy_2016/Cert_271036-284044_13TeV_Legacy2016_Collisions16_JSON.txt
+UL17:
+  lumi_fb: 42.068
+  golden_json: /cvmfs/cms-griddata.cern.ch/cat/metadata/DC/Collisions17/2026-05-28/13TeV/Legacy_2017/Cert_294927-306462_13TeV_UL2017_Collisions17_GoldenJSON.txt
+UL18:
+  lumi_fb: 59.561
+  golden_json: /cvmfs/cms-griddata.cern.ch/cat/metadata/DC/Collisions18/2026-05-28/13TeV/Legacy_2018/Cert_314472-325175_13TeV_Legacy2018_Collisions18_JSON.txt
+normtag: /cvmfs/cms-bril.cern.ch/cms-lumi-pog/Normtags/normtag_PHYSICS.json
+brilws_image: /cvmfs/unpacked.cern.ch/gitlab-registry.cern.ch/cms-cloud/brilws-docker:3.9.4

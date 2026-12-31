@@ -1,0 +1,534 @@
+? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00003
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00002
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00003
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00001
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00003
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v1/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00002
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 161
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00003
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 161
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms161_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 161
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00003
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00016
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00004
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00005
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00006
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00007
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39
+? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39
+? /DarkHiggsToWW_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39
+? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00008
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00015
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp1000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00016
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00017
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp3000_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00018
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms200_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00019
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODAPVv2-106X_mcRun2_asymptotic_preVFP_v11-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GENAPV-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-106X_mcRun2_asymptotic_v17-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL16GEN-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-106X_mc2017_realistic_v9-v4/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL17GEN-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_mZp500_ms300_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-106X_upgrade2018_realistic_v16_L1v1-v3/MINIAODSIM
+: gen_request: NPS-RunIISummer20UL18GEN-00020
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 1
+? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00009
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToZZ_scanZpChi_ms183_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 183
+  npoints: 125
+? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00010
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 200
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00011
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms300_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 300
+  npoints: 112
+? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00012
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZpChi_ms400_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00013
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZpChi_ms500_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 400
+  npoints: 99
+? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL16MiniAODv2-FSMiniUL16_106X_mcRun2_asymptotic_v17-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL16FSGSPremixLLPBugFix-00014
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39
+? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL17MiniAODv2-FSMiniUL17_106X_mc2017_realistic_v9-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL17FSGSPremixLLPBugFix-00015
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39
+? /DarkHiggsToZZ_scanZps_mChi200_TuneCP5_13TeV-madgraph_pythia8/RunIISummer20UL18MiniAODv2-FSMiniUL18_106X_upgrade2018_realistic_v16_L1v1-v2/MINIAODSIM
+: gen_request: NPS-RunIISpring21UL18FSGSPremixLLPBugFix-00015
+  gridpack: /cvmfs/cms-griddata.cern.ch/phys_generator/gridpacks_tarball/pp/13TeV/madgraph/darkHiggs/DarkHiggs_noDHdecay_Zp%i_s%i_Chi%i_slc7_amd64_gcc700_CMSSW_10_6_19_tarball.tar.xz
+  mhs:
+  - 250
+  - 350
+  - 390
+  npoints: 39

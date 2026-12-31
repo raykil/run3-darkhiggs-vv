@@ -850,6 +850,10 @@ data:
       nevents: 583427
       nfiles: 1
       size_gb: 0.6
+    /MET/Run2016B-HIPM_UL2016_NanoAODv15_v2-v1/NANOAOD:
+      nevents: 35927421
+      nfiles: 38
+      size_gb: 43.4
     /MET/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
       nevents: 17381222
       nfiles: 22
@@ -919,6 +923,10 @@ data:
       nevents: 1422819
       nfiles: 2
       size_gb: 1.9
+    /SingleElectron/Run2016B-HIPM_UL2016_NanoAODv15_v2-v1/NANOAOD:
+      nevents: 246440440
+      nfiles: 201
+      size_gb: 328.5
     /SingleElectron/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
       nevents: 97180676
       nfiles: 97
@@ -972,6 +980,10 @@ data:
       nevents: 2789243
       nfiles: 4
       size_gb: 2.9
+    /SingleMuon/Run2016B-HIPM_UL2016_NanoAODv15_v2-v1/NANOAOD:
+      nevents: 158145722
+      nfiles: 111
+      size_gb: 183.4
     /SingleMuon/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
       nevents: 67441308
       nfiles: 64
@@ -1041,6 +1053,10 @@ data:
       nevents: 13119462
       nfiles: 11
       size_gb: 13.5
+    /SinglePhoton/Run2016B-HIPM_UL2016_NanoAODv15_v2-v1/NANOAOD:
+      nevents: 56878553
+      nfiles: 59
+      size_gb: 83.8
     /SinglePhoton/Run2016C-HIPM_UL2016_NanoAODv15-v1/NANOAOD:
       nevents: 23147235
       nfiles: 25

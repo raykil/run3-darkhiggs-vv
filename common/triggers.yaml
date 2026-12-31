@@ -1,0 +1,41 @@
+# Run 2 HLT paths per era (keys as in lumi_run2.yaml); paths in a group are OR'ed.
+#   met: SR, μ and μμ CRs | electron OR photon: e and ee CRs | photon: γ CR | muon: single-μ selection for the MET-trigger efficiency
+# A path missing from a NANO file did not run there (2017B: no Ele115, no _PFHT60): treat it as not fired.
+# 2016–17 e and ee CRs: drop SinglePhoton events that fired an electron path, they are already in SingleElectron.
+UL16APV: &UL16_paths
+  met:
+    - HLT_PFMETNoMu120_PFMHTNoMu120_IDTight
+  electron:
+    - HLT_Ele27_WPTight_Gsf
+    - HLT_Ele115_CaloIdVT_GsfTrkIdT
+  photon:
+    - HLT_Photon175
+  muon:
+    - HLT_IsoMu24
+    - HLT_IsoTkMu24
+    - HLT_Mu50
+UL16: *UL16_paths
+UL17:
+  met:
+    - HLT_PFMETNoMu120_PFMHTNoMu120_IDTight
+    - HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60
+  electron:
+    - HLT_Ele35_WPTight_Gsf
+    - HLT_Ele115_CaloIdVT_GsfTrkIdT
+  photon:
+    - HLT_Photon200
+  muon:
+    - HLT_IsoMu27
+    - HLT_Mu50
+UL18:
+  met:
+    - HLT_PFMETNoMu120_PFMHTNoMu120_IDTight
+    - HLT_PFMETNoMu120_PFMHTNoMu120_IDTight_PFHT60
+  electron:
+    - HLT_Ele32_WPTight_Gsf
+    - HLT_Ele115_CaloIdVT_GsfTrkIdT
+  photon:
+    - HLT_Photon200
+  muon:
+    - HLT_IsoMu24
+    - HLT_Mu50

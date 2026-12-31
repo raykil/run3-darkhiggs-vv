@@ -5,11 +5,11 @@
 run2:
   mc_campaign: RunIISummer20UL*NanoAOD*v15-*150X*/NANOAODSIM
   data:
-    MET:            {query: /MET/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
-    SingleMuon:     {query: /SingleMuon/Run201*-*UL201*_NanoAODv15-v*/NANOAOD, exclude: 'Run2017[GH]'}
-    SingleElectron: {query: /SingleElectron/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
-    EGamma:         {query: /EGamma/Run2018*-UL2018_NanoAODv15-v*/NANOAOD}
-    SinglePhoton:   {query: /SinglePhoton/Run201*-*UL201*_NanoAODv15-v*/NANOAOD}
+    MET:            {query: /MET/Run201*-*UL201*_NanoAODv15*-v*/NANOAOD}
+    SingleMuon:     {query: /SingleMuon/Run201*-*UL201*_NanoAODv15*-v*/NANOAOD, exclude: 'Run2017[GH]'}
+    SingleElectron: {query: /SingleElectron/Run201*-*UL201*_NanoAODv15*-v*/NANOAOD}
+    EGamma:         {query: /EGamma/Run2018*-UL2018_NanoAODv15*-v*/NANOAOD}
+    SinglePhoton:   {query: /SinglePhoton/Run201*-*UL201*_NanoAODv15*-v*/NANOAOD}
   signal:
     # v15 only for UL16APV; other eras get private NanoAODv15 from these MiniAODv2 (D1)
     DarkHiggsToWW_nano:  {query: /DarkHiggsToWW*/RunIISummer20UL*NanoAOD*v15*/NANOAODSIM}
